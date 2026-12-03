@@ -26,3 +26,6 @@ jobs:
 
       - name: Validate Python Code
         run: python -m compileall -q app
+
+      - name: Run Automated Tests
+        run: python -m pytest -v
